@@ -2,7 +2,7 @@
 
 Node editor for the modular `[FUEL_SYSTEM]` section of `flight_model.cfg`, in the style of the electrical, hydraulic and pneumatic editors.
 
-Open `fuel_editor/index.html` in Chrome or Edge (the File System Access API lets Save write straight back to the file).
+Open https://jb3dg.github.io/MSFS2024_FuelSys_GUI/fuel_editor/index.html in Chrome or Edge (the File System Access API lets Save write straight back to the file).
 
 - Tanks, pumps, valves, junctions, fuel selectors (junctions with `Option`s), engines, APU and burners drawn as ASME Y32.10 / ISO 1219 symbols; lines are `Line.N` with Source → Destination.
 - Untouched lines of the cfg are written back byte for byte; the Changes tab shows the diff.
